@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv venv)",
+      "Bash(venv/Scripts/pip install:*)",
+      "Bash(venv/Scripts/python -c \":*)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''app.py''\\).read\\(\\)\\); print\\(''app.py: OK''\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''src/cash_allocation.py''\\).read\\(\\)\\); print\\(''cash_allocation.py: OK''\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''src/backtest.py''\\).read\\(\\)\\); print\\(''backtest.py: OK''\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''config.py''\\).read\\(\\)\\); print\\(''config.py: OK''\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''app.py'', encoding=''utf-8''\\).read\\(\\)\\); print\\(''app.py: OK''\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''src/cash_allocation.py'', encoding=''utf-8''\\).read\\(\\)\\); print\\(''cash_allocation.py: OK''\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''src/backtest.py'', encoding=''utf-8''\\).read\\(\\)\\); print\\(''backtest.py: OK''\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''config.py'', encoding=''utf-8''\\).read\\(\\)\\); print\\(''config.py: OK''\\)\")",
+      "Bash(./venv/Scripts/python -c \"from src.cash_allocation import compute_cash_equity_split, compute_historical_allocations, cape_percentile_to_equity; print\\(''imports OK''\\)\")",
+      "Bash(./venv/Scripts/python -c \"from src.backtest import run_backtest; print\\(''backtest import OK''\\)\")",
+      "Bash(./venv/Scripts/python -c \":*)"
+    ]
+  }
+}
