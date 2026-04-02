@@ -14,7 +14,36 @@
       "Bash(python -c \"import ast; ast.parse\\(open\\(''config.py'', encoding=''utf-8''\\).read\\(\\)\\); print\\(''config.py: OK''\\)\")",
       "Bash(./venv/Scripts/python -c \"from src.cash_allocation import compute_cash_equity_split, compute_historical_allocations, cape_percentile_to_equity; print\\(''imports OK''\\)\")",
       "Bash(./venv/Scripts/python -c \"from src.backtest import run_backtest; print\\(''backtest import OK''\\)\")",
-      "Bash(./venv/Scripts/python -c \":*)"
+      "Bash(./venv/Scripts/python -c \":*)",
+      "Bash(gh auth:*)",
+      "Bash(where gh:*)",
+      "Bash(\"/c/Program Files/GitHub CLI/gh.exe\" auth status)",
+      "Bash(\"/c/Program Files \\(x86\\)/GitHub CLI/gh.exe\" auth status)",
+      "Bash(cmd.exe /c \"where gh\")",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(gh api:*)",
+      "Bash(git config:*)",
+      "Bash(gh repo:*)",
+      "Bash(git remote:*)",
+      "Bash(git push:*)",
+      "Skill(update-config)",
+      "Bash(python:*)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd /c/Users/david/Desktop/CC_Kelly_Investing && git add -A && if ! git diff --cached --quiet 2>/dev/null; then FILES=$(git diff --cached --name-only 2>/dev/null | head -3 | tr '\\n' ' ' | sed 's/ $//'); git commit -m \"Update: $FILES\" && git push origin main 2>&1; fi",
+            "timeout": 30,
+            "statusMessage": "Committing and pushing changes...",
+            "async": true
+          }
+        ]
+      }
     ]
   }
 }
