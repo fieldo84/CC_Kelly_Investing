@@ -1,3 +1,5 @@
+> **SUPERSEDED 2026-12-08: retired, do not use for live decisions. See `SUPERSEDED.md`.**
+
 # Kelly CAPE Country ETF Analyzer
 
 ## Project Overview

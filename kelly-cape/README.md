@@ -1,3 +1,5 @@
+> **SUPERSEDED 2026-12-08: retired, do not use for live decisions. See `SUPERSEDED.md`.**
+
 # Kelly CAPE Country ETF Analyzer
 
 A Python-based investment analysis tool with a Streamlit dashboard for country ETF allocation using CAPE (Shiller PE) mean reversion and Kelly Criterion position sizing.

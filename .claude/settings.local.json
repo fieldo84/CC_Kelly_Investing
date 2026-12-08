@@ -37,7 +37,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "cd /c/Users/david/Desktop/CC_Kelly_Investing && git add -A && if ! git diff --cached --quiet 2>/dev/null; then FILES=$(git diff --cached --name-only 2>/dev/null | head -3 | tr '\\n' ' ' | sed 's/ $//'); git commit -m \"Update: $FILES\" && git push origin main 2>&1; fi",
+            "command": "cd /c/Users/david/Desktop/SS_CC_Kelly_Investing && git add -A && if ! git diff --cached --quiet 2>/dev/null; then FILES=$(git diff --cached --name-only 2>/dev/null | head -3 | tr '\\n' ' ' | sed 's/ $//'); git commit -m \"Update: $FILES\" && git push origin main 2>&1; fi",
             "timeout": 30,
             "statusMessage": "Committing and pushing changes...",
             "async": true
