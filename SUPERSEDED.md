@@ -18,7 +18,7 @@ Known issues found in this codebase during the review (left unfixed here on purp
 - `kelly-cape/src/etf_prices.py`: FX is forward- and back-filled, so early prices are converted at a later FX rate;
   if the FX download fails, USD prices are left unconverted (warning only) and cached; partial price downloads
   (NaN columns for failed tickers) are cached.
-- `kelly-cape/src/exits.py` (`free_ride`): a holding with no price at all is skipped silently (missing from the table
+- `kelly-cape/src/exits.py` (`free_ride_calculator`): a holding with no price at all is skipped silently (missing from the table
   and the action signals).
 - `kelly-cape/data/country_etf_map.json`: IIND.AX tracks India *Quality* (not the broad Indian market); FXI is the
   FTSE China 50 large caps only.
